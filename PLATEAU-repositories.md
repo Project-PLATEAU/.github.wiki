@@ -40,7 +40,7 @@
 |2|[cesium-unreal](https://github.com/Project-PLATEAU/cesium-unreal)|UC22-030「防災エリアマネジメントDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-030/)|
 |3|[landscape-design-tool](https://github.com/Project-PLATEAU/landscape-design-tool)|UC22-045「景観まちづくりDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-045/)|
 |4|[Volume-Shape-Generator](https://github.com/Project-PLATEAU/Volume-Shape-Generator)|UC22-003「容積率可視化シミュレータ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-003/)|
-|5|[UC22-007-Update-Priority-Map](https://github.com/Project-PLATEAU/UC22-007-Update-Priority-Map)|UC22-007「3D都市モデルの更新優先度マップ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-007/)|
+|5|[Update-Priority-Map](https://github.com/Project-PLATEAU/Update-Priority-Map)|UC22-007「3D都市モデルの更新優先度マップ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-007/)|
 |6|[UC22-008-Building-matching-WebAPI](https://github.com/Project-PLATEAU/UC22-008-Building-matching-WebAPI)|UC22-008「3D都市モデルを基礎としたIDマッチング基盤」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-008/)|
 |7|[UC22-010-QGIS-DisasterWastePlugin](https://github.com/Project-PLATEAU/UC22-010-QGIS-DisasterWastePlugin)|UC22-010「災害廃棄物発生量シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-010/)|
 |8|[UC22-011-SkylinesPLATEAU](https://github.com/Project-PLATEAU/UC22-011-SkylinesPLATEAU)|UC22-011「ゲーミフィケーションによる参加型まちづくり」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-011/)|
