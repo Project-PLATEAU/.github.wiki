@@ -38,7 +38,7 @@
 |---|---|---|---|
 |1|[AMCI-Sample](https://github.com/Project-PLATEAU/AMCI-Sample)|UC21-004「大丸有　Area Management City Index（AMCI）」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc21-004/)|
 |2|[cesium-unreal](https://github.com/Project-PLATEAU/cesium-unreal)|UC22-030「防災エリアマネジメントDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-030/)|
-|3|[PLATEAU-UC22-045-landscape-design-tool](https://github.com/Project-PLATEAU/PLATEAU-UC22-045-landscape-design-tool)|UC22-045「景観まちづくりDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-045/)|
+|3|[landscape-design-tool](https://github.com/Project-PLATEAU/landscape-design-tool)|UC22-045「景観まちづくりDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-045/)|
 |4|[UC22-003-Volume-Shape-Generator](https://github.com/Project-PLATEAU/UC22-003-Volume-Shape-Generator)|UC22-003「容積率可視化シミュレータ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-003/)|
 |5|[UC22-007-Update-Priority-Map](https://github.com/Project-PLATEAU/UC22-007-Update-Priority-Map)|UC22-007「3D都市モデルの更新優先度マップ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-007/)|
 |6|[UC22-008-Building-matching-WebAPI](https://github.com/Project-PLATEAU/UC22-008-Building-matching-WebAPI)|UC22-008「3D都市モデルを基礎としたIDマッチング基盤」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-008/)|
@@ -58,7 +58,7 @@
 |20|[UC22-035-AR-tagging-tool](https://github.com/Project-PLATEAU/UC22-035-AR-tagging-tool)|UC22-035「XR技術を用いた体感型アーバンプランニングツール」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-035/)|
 |21|[UC22-039-evacuation-simulation-tools](https://github.com/Project-PLATEAU/UC22-039-evacuation-simulation-tools)|UC22-039「徒歩及び車による時系列水害避難行動シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-039/)|
 |22|[UC22-040-QGIS-aggregate-plugin](https://github.com/Project-PLATEAU/UC22-040-QGIS-aggregate-plugin)|UC22-040「ウォーカブルな空間設計のためのスマート・プランニング」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-040/)|
-|23|[UC22-041-reearth-plugin-routesearch-widget](https://github.com/Project-PLATEAU/UC22-041-reearth-plugin-routesearch-widget)|UC22-041「住民個人の避難行動立案支援ツール」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-041/)|
+|23|[reearth-plugin-routesearch-widget](https://github.com/Project-PLATEAU/reearth-plugin-routesearch-widget)|UC22-041「住民個人の避難行動立案支援ツール」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-041/)|
 
 
 ## その他
