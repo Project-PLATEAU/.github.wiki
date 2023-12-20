@@ -44,11 +44,11 @@
 |6|[Building-matching-WebAPI](https://github.com/Project-PLATEAU/Building-matching-WebAPI)|UC22-008「3D都市モデルを基礎としたIDマッチング基盤」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-008/)|
 |7|[UC22-010-QGIS-DisasterWastePlugin](https://github.com/Project-PLATEAU/UC22-010-QGIS-DisasterWastePlugin)|UC22-010「災害廃棄物発生量シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-010/)|
 |8|[UC22-011-SkylinesPLATEAU](https://github.com/Project-PLATEAU/UC22-011-SkylinesPLATEAU)|UC22-011「ゲーミフィケーションによる参加型まちづくり」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-011/)|
-|9|[UC22-012-development-permission](https://github.com/Project-PLATEAU/UC22-012-development-permission)|UC22-012「開発許可のDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-012/)|
-|10|[UC22-013-SolarPotential](https://github.com/Project-PLATEAU/UC22-013-SolarPotential)|UC22-013「カーボンニュートラル施策推進支援システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-013/)|
-|11|[UC22-018-disaster-prevention-support](https://github.com/Project-PLATEAU/UC22-018-disaster-prevention-support)|UC22-018「地域防災支援プラグイン」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-018/)|
-|12|[UC22-020-Urban-structure-simulation](https://github.com/Project-PLATEAU/UC22-020-Urban-structure-simulation)|UC22-020「都市構造シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-020/)|
-|13|[UC22-023-Pedestrian-Simulation-Model-for-artisocCloud](https://github.com/Project-PLATEAU/UC22-023-Pedestrian-Simulation-Model-for-artisocCloud)|UC22-023「歩行者移動・回遊行動シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-023/)|
+|9|[development-permission](https://github.com/Project-PLATEAU/development-permission)|UC22-012「開発許可のDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-012/)|
+|10|[SolarPotential](https://github.com/Project-PLATEAU/SolarPotential)|UC22-013「カーボンニュートラル施策推進支援システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-013/)|
+|11|[disaster-prevention-support](https://github.com/Project-PLATEAU/disaster-prevention-support)|UC22-018「地域防災支援プラグイン」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-018/)|
+|12|[Urban-structure-simulation](https://github.com/Project-PLATEAU/Urban-structure-simulation)|UC22-020「都市構造シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-020/)|
+|13|[Pedestrian-Simulation-Model-for-artisocCloud](https://github.com/Project-PLATEAU/Pedestrian-Simulation-Model-for-artisocCloud)|UC22-023「歩行者移動・回遊行動シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-023/)|
 |14|[AGV-Realtime-Monitoring-System](https://github.com/Project-PLATEAU/AGV-Realtime-Monitoring-System)|UC22-024「3D都市モデルとBIMを活用したモビリティ自律運行システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |15|[CityGMLtoRobotMap](https://github.com/Project-PLATEAU/CityGMLtoRobotMap)|UC22-024「3D都市モデルとBIMを活用したモビリティ自律運行システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |16|[Rviz-Mission-Create-Plugin](https://github.com/Project-PLATEAU/Rviz-Mission-Create-Plugin)|UC22-024「3D都市モデルとBIMを活用したモビリティ自律運行システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
