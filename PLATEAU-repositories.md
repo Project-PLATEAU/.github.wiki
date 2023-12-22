@@ -49,8 +49,8 @@
 |4|[Volume-Shape-Generator](https://github.com/Project-PLATEAU/Volume-Shape-Generator)|UC22-003「容積率可視化シミュレータ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-003/)|
 |5|[Update-Priority-Map](https://github.com/Project-PLATEAU/Update-Priority-Map)|UC22-007「3D都市モデルの更新優先度マップ」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-007/)|
 |6|[Building-matching-WebAPI](https://github.com/Project-PLATEAU/Building-matching-WebAPI)|UC22-008「3D都市モデルを基礎としたIDマッチング基盤」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-008/)|
-|7|[UC22-010-QGIS-DisasterWastePlugin](https://github.com/Project-PLATEAU/UC22-010-QGIS-DisasterWastePlugin)|UC22-010「災害廃棄物発生量シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-010/)|
-|8|[UC22-011-SkylinesPLATEAU](https://github.com/Project-PLATEAU/UC22-011-SkylinesPLATEAU)|UC22-011「ゲーミフィケーションによる参加型まちづくり」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-011/)|
+|7|[QGIS-DisasterWastePlugin](https://github.com/Project-PLATEAU/QGIS-DisasterWastePlugin)|UC22-010「災害廃棄物発生量シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-010/)|
+|8|[SkylinesPLATEAU](https://github.com/Project-PLATEAU/SkylinesPLATEAU)|UC22-011「ゲーミフィケーションによる参加型まちづくり」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-011/)|
 |9|[development-permission](https://github.com/Project-PLATEAU/development-permission)|UC22-012「開発許可のDX」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-012/)|
 |10|[SolarPotential](https://github.com/Project-PLATEAU/SolarPotential)|UC22-013「カーボンニュートラル施策推進支援システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-013/)|
 |11|[disaster-prevention-support](https://github.com/Project-PLATEAU/disaster-prevention-support)|UC22-018「地域防災支援プラグイン」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-018/)|
@@ -61,7 +61,7 @@
 |16|[Rviz-Mission-Create-Plugin](https://github.com/Project-PLATEAU/Rviz-Mission-Create-Plugin)|UC22-024「3D都市モデルとBIMを活用したモビリティ自律運行システム」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |17|[openfoam-snow-sim-tool](https://github.com/Project-PLATEAU/openfoam-snow-sim-tool)|UC22-027「雪害対策支援ツール」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-027/)|
 |18|[areamanagement-dashboard-tool](https://github.com/Project-PLATEAU/areamanagement-dashboard-tool)|UC22-028「エリアマネジメント・ダッシュボードの構築」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-028/)|
-|19|[UC22-034-reearth-plugin-floodrisk-widget](https://github.com/Project-PLATEAU/UC22-034-reearth-plugin-floodrisk-widget)|UC22-034「河川整備効果の見える化」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-034/)|
+|19|[reearth-plugin-floodrisk-widget](https://github.com/Project-PLATEAU/reearth-plugin-floodrisk-widget)|UC22-034「河川整備効果の見える化」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-034/)|
 |20|[AR-tagging-tool](https://github.com/Project-PLATEAU/AR-tagging-tool)|UC22-035「XR技術を用いた体感型アーバンプランニングツール」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-035/)|
 |21|[evacuation-simulation-tools](https://github.com/Project-PLATEAU/evacuation-simulation-tools)|UC22-039「徒歩及び車による時系列水害避難行動シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-039/)|
 |22|[QGIS-aggregate-plugin](https://github.com/Project-PLATEAU/QGIS-aggregate-plugin)|UC22-040「ウォーカブルな空間設計のためのスマート・プランニング」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-040/)|
