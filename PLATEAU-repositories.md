@@ -1,5 +1,12 @@
 # PLATEAU GitHub リポジトリ一覧
 
+## 全般
+
+|No.|リポジトリ名|説明|
+|---|---|---|
+|1|[plateau-naming-docs](https://github.com/Project-PLATEAU/plateau-naming-docs)|Project PLATEAUとして公開するオープンデータのダウンロードファイル命名規則及びフォルダ構成規則|
+|2|[plateau-streaming-tutorial](https://github.com/Project-PLATEAU/plateau-streaming-tutorial)|PLATEAU配信サービス利用のためのチュートリアル|
+
 ## ツール
 |No.|分類|リポジトリ名|説明|
 |---|---|---|---|
@@ -59,11 +66,3 @@
 |21|[evacuation-simulation-tools](https://github.com/Project-PLATEAU/evacuation-simulation-tools)|UC22-039「徒歩及び車による時系列水害避難行動シミュレーション」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-039/)|
 |22|[QGIS-aggregate-plugin](https://github.com/Project-PLATEAU/QGIS-aggregate-plugin)|UC22-040「ウォーカブルな空間設計のためのスマート・プランニング」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-040/)|
 |23|[reearth-plugin-routesearch-widget](https://github.com/Project-PLATEAU/reearth-plugin-routesearch-widget)|UC22-041「住民個人の避難行動立案支援ツール」|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-041/)|
-
-
-## その他
-
-|No.|リポジトリ名|説明|
-|---|---|---|
-|1|[plateau-naming-docs](https://github.com/Project-PLATEAU/plateau-naming-docs)|Project PLATEAUとして公開するオープンデータのダウンロードファイル命名規則及びフォルダ構成規則|
-|2|[plateau-streaming-tutorial](https://github.com/Project-PLATEAU/plateau-streaming-tutorial)|PLATEAU配信サービス利用のためのチュートリアル|
