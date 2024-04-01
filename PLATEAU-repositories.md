@@ -64,7 +64,7 @@
 |3|[Update-Priority-Map](https://github.com/Project-PLATEAU/Update-Priority-Map)|UC22-07：3D都市モデルの更新優先度マップ|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-007/)|
 |4|[Building-matching-WebAPI](https://github.com/Project-PLATEAU/Building-matching-WebAPI)|UC22-08：3D都市モデルを基礎としたIDマッチング基盤|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-008/)|
 |5|[QGIS-DisasterWastePlugin](https://github.com/Project-PLATEAU/QGIS-DisasterWastePlugin)|UC22-10：災害廃棄物発生量シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-010/)|
-|6|[SkylinesPLATEAU](https://github.com/Project-PLATEAU/SkylinesPLATEAU)|UC22-11：ゲーミフィケーションによる参加型まちづくり|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-011/)|
+|6|[SkylinesPLATEAU](https://github.com/Project-PLATEAU/SkylinesPLATEAU)|UC23-12：ゲーミフィケーションによる参加型まちづくりv2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-12/)|
 |7|[development-permission](https://github.com/Project-PLATEAU/development-permission)|UC22-12：開発許可のDX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-012/)|
 |8|[SolarPotential](https://github.com/Project-PLATEAU/SolarPotential)|UC22-13：カーボンニュートラル施策推進支援システム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-013/)|
 |9|[disaster-prevention-support](https://github.com/Project-PLATEAU/disaster-prevention-support)|UC22-18：地域防災支援プラグイン|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-018/)|
