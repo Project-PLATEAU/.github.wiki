@@ -68,7 +68,7 @@
 |7|[development-permission](https://github.com/Project-PLATEAU/development-permission)|UC22-12：開発許可のDX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-012/)|
 |8|[SolarPotential](https://github.com/Project-PLATEAU/SolarPotential)|UC22-13：カーボンニュートラル施策推進支援システム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-013/)|
 |9|[disaster-prevention-support](https://github.com/Project-PLATEAU/disaster-prevention-support)|UC22-18：地域防災支援プラグイン|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-018/)|
-|10|[Urban-structure-simulation](https://github.com/Project-PLATEAU/Urban-structure-simulation)|UC22-20：都市構造シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-020/)|
+|10|[Urban-structure-simulation](https://github.com/Project-PLATEAU/Urban-structure-simulation)|UC23-07：都市構造シミュレーションv2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-07/)|
 |11|[Pedestrian-Simulation-Model-for-artisocCloud](https://github.com/Project-PLATEAU/Pedestrian-Simulation-Model-for-artisocCloud)|UC22-23：歩行者移動・回遊行動シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-023/)|
 |12|[AGV-Realtime-Monitoring-System](https://github.com/Project-PLATEAU/AGV-Realtime-Monitoring-System)|UC22-24：3D都市モデルとBIMを活用したモビリティ自律運行システム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |13|[CityGMLtoRobotMap](https://github.com/Project-PLATEAU/CityGMLtoRobotMap)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
