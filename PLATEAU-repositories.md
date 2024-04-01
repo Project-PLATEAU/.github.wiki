@@ -71,8 +71,8 @@
 |10|[Urban-structure-simulation](https://github.com/Project-PLATEAU/Urban-structure-simulation)|UC22-20：都市構造シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-020/)|
 |11|[Pedestrian-Simulation-Model-for-artisocCloud](https://github.com/Project-PLATEAU/Pedestrian-Simulation-Model-for-artisocCloud)|UC22-23：歩行者移動・回遊行動シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-023/)|
 |12|[AGV-Realtime-Monitoring-System](https://github.com/Project-PLATEAU/AGV-Realtime-Monitoring-System)|UC22-24：3D都市モデルとBIMを活用したモビリティ自律運行システム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
-|13|[CityGMLtoRobotMap](https://github.com/Project-PLATEAU/CityGMLtoRobotMap)| |[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
-|14|[Rviz-Mission-Create-Plugin](https://github.com/Project-PLATEAU/Rviz-Mission-Create-Plugin)| |[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
+|13|[CityGMLtoRobotMap](https://github.com/Project-PLATEAU/CityGMLtoRobotMap)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
+|14|[Rviz-Mission-Create-Plugin](https://github.com/Project-PLATEAU/Rviz-Mission-Create-Plugin)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |15|[openfoam-snow-sim-tool](https://github.com/Project-PLATEAU/openfoam-snow-sim-tool)|UC22-27：雪害対策支援ツール|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-027/)|
 |16|[areamanagement-dashboard-tool](https://github.com/Project-PLATEAU/areamanagement-dashboard-tool)|UC22-28：エリアマネジメント・ダッシュボードの構築|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-028/)|
 |17|[cesium-unreal](https://github.com/Project-PLATEAU/cesium-unreal)|UC22-30：防災エリアマネジメントDX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-030/)|
@@ -84,9 +84,9 @@
 |23|[landscape-design-tool](https://github.com/Project-PLATEAU/landscape-design-tool)|UC22-45：景観まちづくりDX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-045/)|
 |24|[PLATEAU-TwinLink](https://github.com/Project-PLATEAU/PLATEAU-TwinLink)|DT23-05：3D都市モデル、BIMモデル、空間IDを統合した都市開発支援ツールの開発|[リンク](https://www.mlit.go.jp/plateau/use-case/dt23-05/)|
 |25|[reearth-plugin-flooddamage-widget](https://github.com/Project-PLATEAU/reearth-plugin-flooddamage-widget)|UC23-01：人工衛星観測データを用いた浸水被害把握|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-01/)|
-|26|[SAR-image-based-flood-damage-detector](https://github.com/Project-PLATEAU/SAR-image-based-flood-damage-detector)| |[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-01/)|
+|26|[SAR-image-based-flood-damage-detector](https://github.com/Project-PLATEAU/SAR-image-based-flood-damage-detector)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-01/)|
 |27|[Building-collapse-detector](https://github.com/Project-PLATEAU/Building-collapse-detector)|UC23-02：精緻な土砂災害シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-02/)|
-|28|[Debris-flow-visualization-tool](https://github.com/Project-PLATEAU/Debris-flow-visualization-tool)| |[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-02/)|
+|28|[Debris-flow-visualization-tool](https://github.com/Project-PLATEAU/Debris-flow-visualization-tool)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-02/)|
 |29|[Disaster-damage-simulator](https://github.com/Project-PLATEAU/Disaster-damage-simulator)|UC23-03：損害保険支払い作業の迅速化|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-03/)|
 |30|[Tangible-UI-system](https://github.com/Project-PLATEAU/Tangible-UI-system)|UC23-09：タンジブルインターフェースを活用した住民参加型まちづくり|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-09/)|
 |31|[Sewage-thermal-matching-system](https://github.com/Project-PLATEAU/Sewage-thermal-matching-system)|UC23-13：下水熱利用促進のためのマッチングシステム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-13/)|
