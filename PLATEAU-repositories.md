@@ -6,6 +6,8 @@
 |---|---|---|
 |1|[plateau-naming-docs](https://github.com/Project-PLATEAU/plateau-naming-docs)|Project PLATEAUとして公開するオープンデータのダウンロードファイル命名規則及びフォルダ構成規則|
 |2|[plateau-streaming-tutorial](https://github.com/Project-PLATEAU/plateau-streaming-tutorial)|PLATEAU配信サービス利用のためのチュートリアル|
+|3|[PLATEAU-Terria-web-app](https://github.com/Project-PLATEAU/PLATEAU-Terria-web-app)|[「Terriaを用いたPLATEAU VIEWでの経路検索Webアプリの作り方」](https://www.youtube.com/watch?v=Us73IbVsbDc)のサンプルプロジェクト|
+
 
 ## ツール
 |No.|分類|リポジトリ名|説明|
@@ -35,7 +37,6 @@
 |23| |[libplateau](https://github.com/Project-PLATEAU/libplateau)|3D都市モデルを扱うためのC++ライブラリ|
 |24| |[PLATEAU-generator-for-spatialid](https://github.com/Project-PLATEAU/PLATEAU-generator-for-spatialid)|PLATEAUのための空間ID生成ツール|
 |25| |[Auto-Create-bldg-lod2-tool](https://github.com/Project-PLATEAU/Auto-Create-bldg-lod2-tool)|LOD2建築物モデル自動生成ツール|
-|26| |[PLATEAU-Terria-web-app](https://github.com/Project-PLATEAU/PLATEAU-Terria-web-app)|[「Terriaを用いたPLATEAU VIEWでの経路検索Webアプリの作り方」](https://www.youtube.com/watch?v=Us73IbVsbDc)のサンプルプロジェクト|
 
 
 
