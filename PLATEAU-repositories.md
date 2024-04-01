@@ -48,11 +48,6 @@
 |34| |[Auto-Create-tran-lod1-2-tool](https://github.com/Project-PLATEAU/Auto-Create-tran-lod1-2-tool)|LOD1-2道路モデル自動作成ツール|
 |35|ID連携|[RealEstateID-matching-system](https://github.com/Project-PLATEAU/RealEstateID-matching-system)|3D都市モデルへ不動産IDを付与するツール|
 |36| |[PLATEAU-generator-for-spatialid](https://github.com/Project-PLATEAU/PLATEAU-generator-for-spatialid)|PLATEAUのための空間ID生成ツール|
-|37|品質検査|[CityGML-evaluation-system](https://github.com/Project-PLATEAU/CityGML-evaluation-system)|3D都市モデルの品質管理支援のための品質評価システム|
-|38| |[CityGML-geometry-validator](https://github.com/Project-PLATEAU/CityGML-geometry-validator)|3D都市モデルの品質管理支援のための位相一貫性検証機能|
-|39| |[CityGML-production-system](https://github.com/Project-PLATEAU/CityGML-production-system)|3D都市モデルの構築等に関する品質管理（主題属性正確度検証）、データ入出力、オープンデータ化を支援するための機能を提供するWordPressのプラグイン|
-|40| |[CityGML-validation-function](https://github.com/Project-PLATEAU/CityGML-validation-function)|3D都市モデルの品質管理支援のための書式・概念一貫性検証機能の利用方法のチュートリアル|
-
 
 
 ## ユースケース開発の成果
