@@ -7,6 +7,7 @@
 |1|[plateau-naming-docs](https://github.com/Project-PLATEAU/plateau-naming-docs)|Project PLATEAUとして公開するオープンデータのダウンロードファイル命名規則及びフォルダ構成規則|
 |2|[plateau-streaming-tutorial](https://github.com/Project-PLATEAU/plateau-streaming-tutorial)|PLATEAU配信サービス利用のためのチュートリアル|
 |3|[PLATEAU-Terria-web-app](https://github.com/Project-PLATEAU/PLATEAU-Terria-web-app)|[「Terriaを用いたPLATEAU VIEWでの経路検索Webアプリの作り方」](https://www.youtube.com/watch?v=Us73IbVsbDc)のサンプルプロジェクト|
+|4|[storytelling-webgis-sample](https://github.com/Project-PLATEAU/storytelling-webgis-sample)|ストーリーテリング型 WebGIS 「PLATEAU Past & Future for Action」|
 
 
 ## ツール
@@ -60,7 +61,7 @@
 |4|[Building-matching-WebAPI](https://github.com/Project-PLATEAU/Building-matching-WebAPI)|UC22-08：3D都市モデルを基礎としたIDマッチング基盤|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-008/)|
 |5|[QGIS-DisasterWastePlugin](https://github.com/Project-PLATEAU/QGIS-DisasterWastePlugin)|UC22-10：災害廃棄物発生量シミュレーション|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-010/)|
 |6|[SkylinesPLATEAU](https://github.com/Project-PLATEAU/SkylinesPLATEAU)|UC23-12：ゲーミフィケーションによる参加型まちづくりv2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-12/)|
-|7|[development-permission](https://github.com/Project-PLATEAU/development-permission)|UC22-12：開発許可のDX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-012/)|
+|7|[development-permission](https://github.com/Project-PLATEAU/development-permission)|UC23-06：開発許可のDX v2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-06/)|
 |8|[SolarPotential](https://github.com/Project-PLATEAU/SolarPotential)|UC22-13：カーボンニュートラル施策推進支援システム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-013/)|
 |9|[disaster-prevention-support](https://github.com/Project-PLATEAU/disaster-prevention-support)|UC22-18：地域防災支援プラグイン|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-018/)|
 |10|[Urban-structure-simulation](https://github.com/Project-PLATEAU/Urban-structure-simulation)|UC23-07：都市構造シミュレーションv2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-07/)|
@@ -69,7 +70,7 @@
 |13|[CityGMLtoRobotMap](https://github.com/Project-PLATEAU/CityGMLtoRobotMap)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |14|[Rviz-Mission-Create-Plugin](https://github.com/Project-PLATEAU/Rviz-Mission-Create-Plugin)|同上|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-024/)|
 |15|[openfoam-snow-sim-tool](https://github.com/Project-PLATEAU/openfoam-snow-sim-tool)|UC22-27：雪害対策支援ツール|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-027/)|
-|16|[areamanagement-dashboard-tool](https://github.com/Project-PLATEAU/areamanagement-dashboard-tool)|UC22-28：エリアマネジメント・ダッシュボードの構築|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-028/)|
+|16|[areamanagement-dashboard-tool](https://github.com/Project-PLATEAU/areamanagement-dashboard-tool)|UC23-10：エリアマネジメント・ダッシュボードの構築v2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-10/)|
 |17|[cesium-unreal](https://github.com/Project-PLATEAU/cesium-unreal)|UC22-30：防災エリアマネジメントDX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-030/)|
 |18|[reearth-plugin-floodrisk-widget](https://github.com/Project-PLATEAU/reearth-plugin-floodrisk-widget)|UC22-34：河川整備効果の見える化|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-034/)|
 |19|[AR-tagging-tool](https://github.com/Project-PLATEAU/AR-tagging-tool)|UC22-35：XR技術を用いた体感型アーバンプランニングツール|[リンク](https://www.mlit.go.jp/plateau/use-case/uc22-035/)|
