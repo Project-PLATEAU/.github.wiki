@@ -88,4 +88,3 @@
 |31|[Sewage-thermal-matching-system](https://github.com/Project-PLATEAU/Sewage-thermal-matching-system)|UC23-13：下水熱利用促進のためのマッチングシステム|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-13/)|
 |32|[Tree-management-system](https://github.com/Project-PLATEAU/Tree-management-system)|UC23-14：市民協働による樹木管理DX|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-14/)|
 |33|[PLATEAU-PointCloud-Generator](https://github.com/Project-PLATEAU/PLATEAU-PointCloud-Generator)|UC23-17-2：3D都市モデルとBIMを活用したモビリティ自律運航システム（車両）v2.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-17-2/)|
-|34|[PLATEAU-PretiaVPS-AR-app](https://github.com/Project-PLATEAU/PLATEAU-PretiaVPS-AR-app)|UC23-18：3D都市モデルに最適化したVPSの開発v3.0|[リンク](https://www.mlit.go.jp/plateau/use-case/uc23-18/)|
